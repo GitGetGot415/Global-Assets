@@ -16,6 +16,9 @@
 | Jiang Zemin | GitGetGot415 |
 | John Chapple | GitGetGot415 |
 | John Major | GitGetGot415 |
+| Margaret Thatcher | GitGetGot415 |
+| Martha Laurent 1996 | GitGetGot415 |
+| Martha Laurent 1997 | GitGetGot415 |
 | Mikhail Gorbachev | GitGetGot415 |
 | Mikhail Moiseyev | GitGetGot415 |
 | Pierre Fontaine | GitGetGot415 |
