@@ -2,6 +2,7 @@
 
 | Portrait name | Status |
 | --- | --- |
+| Aamari Zeroual | GitGetGot415 |
 | Alexander Lebed | GitGetGot415 |
 | Boris Gromov | GitGetGot415 |
 | Chi Haotian | GitGetGot415 |
@@ -22,6 +23,7 @@
 | Mikhail Gorbachev | GitGetGot415 |
 | Mikhail Moiseyev | GitGetGot415 |
 | Pierre Fontaine | GitGetGot415 |
+| Rachel Garcia | GitGetGot415 |
 | Ryuzo Sejima | GitGetGot415 |
 | Shigeto Nagano | GitGetGot415 |
 | Taizo Terashima | GitGetGot415 |
