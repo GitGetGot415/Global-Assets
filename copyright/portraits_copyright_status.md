@@ -31,4 +31,5 @@
 | The Rot | Public Domain |
 | Valentin Varennikov | GitGetGot415 |
 | Viktor Yermakov | GitGetGot415 |
+| Winston Churchill | GitGetGot415 |
 | Yasmine Moreau | GitGetGot415 |
