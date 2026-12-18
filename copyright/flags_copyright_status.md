@@ -250,6 +250,7 @@
 | [Guinea](https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg) | Public Domain |
 | [Guinea-Bissau](https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg) | Public Domain |
 | [Guyana](https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg) | Public Domain |
+| Guyane | Public Domain |
 | [Haiti](https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg) | Public Domain |
 | [Hamburg](https://commons.wikimedia.org/wiki/File:Flag_of_Hamburg.svg) | Public Domain |
 | Happy Bubbles | Public Domain |
@@ -281,6 +282,7 @@
 | [Iraq](https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg) | Public Domain |
 | [Ireland](https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg) | Public Domain |
 | [Irkutsk](https://tno.wiki.gg/wiki/File:Union_of_Soviet_Socialist_Republics_%28Irkutsk%29.png) | TNO |
+| Iron Confederacy | Public Domain |
 | [Iroquois Confederacy](https://commons.wikimedia.org/wiki/File:Flag_of_the_Iroquois_Confederacy.svg) | Public Domain |
 | Islamic Republic of Japan | Public Domain |
 | [Israel](https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg) | Public Domain |
@@ -661,6 +663,7 @@
 | THE SOCIALITE KITCHEN & BREWERY | Public Domain |
 | The Spice & Tea Exchange | Public Domain |
 | [Thirteen Colonies](https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_%281776%E2%80%931777%29.svg) | Public Domain |
+| Three Fires Confederacy | Public Domain |
 | [Tibet](https://commons.wikimedia.org/wiki/File:Flag_of_Tibet.svg) | Public Domain |
 | [Tierra del Fuego](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Tierra_del_Fuego.svg) | Public Domain |
 | [Timbuktu](https://eu4.paradoxwikis.com/index.php?title=File:Timbuktu.png) | Paradox (license unverified) |
