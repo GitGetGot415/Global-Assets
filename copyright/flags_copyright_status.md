@@ -250,7 +250,6 @@
 | [Guinea](https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg) | Public Domain |
 | [Guinea-Bissau](https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg) | Public Domain |
 | [Guyana](https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg) | Public Domain |
-| Guyane | Public Domain |
 | [Haiti](https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg) | Public Domain |
 | [Hamburg](https://commons.wikimedia.org/wiki/File:Flag_of_Hamburg.svg) | Public Domain |
 | Happy Bubbles | Public Domain |
