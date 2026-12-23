@@ -12,6 +12,7 @@
 | Fritz Weber | GitGetGot415 |
 | generic_portrait | GitGetGot415 |
 | Gigachad | Public Domain |
+| Glegle | Public Domain |
 | Hildehrand Nachtnebel (F) | GitGetGot415 |
 | Hildehrand Nachtnebel (M) | GitGetGot415 |
 | Jiang Zemin | GitGetGot415 |
