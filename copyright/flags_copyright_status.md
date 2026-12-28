@@ -17,6 +17,7 @@
 | [Alberta](https://commons.wikimedia.org/wiki/File:Flag_of_Alberta.svg) | Public Domain |
 | Aleenk Technologies | Public Domain |
 | [Algeria](https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg) | Public Domain |
+| [Algiers](https://commons.wikimedia.org/wiki/File:Flag_of_Regency_of_Algiers.svg) | Public Domain |
 | [Almaty](https://commons.wikimedia.org/wiki/File:Flag_of_Almaty.svg "Source page lists CC BY-SA 3.0, GFDL, Public domain") | Public Domain |
 | Alsace-Lorraine | Public Domain |
 | [Alto Rio Negro](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_del_R%C3%ADo_Negro.svg "Source page lists CC BY 4.0") | CC BY 4.0 |
@@ -48,11 +49,13 @@
 | Australia-Hungary | Public Domain |
 | [Austria](https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg) | Public Domain |
 | [Austria-Hungary](https://commons.wikimedia.org/wiki/File:Flag_of_Austria-Hungary.svg) | CC BY-SA 3.0 |
+| [Austrian Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Habsburg_Monarchy.svg) | Public Domain |
 | Ayutthaya Kingdom | Public Domain |
 | [Azad Hind](https://commons.wikimedia.org/wiki/File:AzadHindFlag.png "Design reference for the springing tiger tricolor") | Public Domain |
 | [Azande](https://commons.wikimedia.org/wiki/File:Flag_of_the_Azania_Liberation_Front.svg "Matching flag design from the Azania Liberation Front") | Public Domain |
 | [Azerbaijan](https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg) | Public Domain |
 | Aztec Empire | Public Domain |
+| [Baden](https://commons.wikimedia.org/wiki/File:Flagge_Gro%C3%9Fherzogtum_Baden_%281891%E2%80%931918%29.svg) | Public Domain |
 | [Bahia](https://commons.wikimedia.org/wiki/File:Bandeira_da_Bahia.svg) | Public Domain |
 | [Bahrain](https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg) | Public Domain |
 | [Baja California](https://commons.wikimedia.org/wiki/File:Flag_of_Baja_California.svg) | Public Domain |
@@ -60,6 +63,7 @@
 | [Barotseland](https://commons.wikimedia.org/wiki/File:Flag_of_Barotseland.svg) | Public Domain |
 | [Basque Country](https://commons.wikimedia.org/wiki/File:Flag_of_the_Basque_Country.svg) | CC BY-SA 2.5 |
 | Batavian Commune | Kaiserreich |
+| [Batavian Republic](https://commons.wikimedia.org/wiki/File:Flag_of_the_navy_of_the_Batavian_Republic.svg) | CC0 |
 | Bathrooms | Public Domain |
 | [Bavaria](https://commons.wikimedia.org/wiki/File:Flag_of_Bavaria_%28lozengy%29.svg) | Public Domain |
 | Bay Plunge | Public Domain |
@@ -164,6 +168,7 @@
 | [Delhi](https://eu4.paradoxwikis.com/File:Delhi.png) | Public Domain |
 | [Democratic Republic of the Congo](https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg) | Public Domain |
 | [Denmark](https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg) | Public Domain |
+| [Denmark-Norway](https://commons.wikimedia.org/wiki/File:Flag_of_Denmark_%28state%29.svg) | Public Domain |
 | [Deseret](https://commons.wikimedia.org/wiki/File:Alleged_Mormon_flag_1877.svg) | Public Domain |
 | [Djibouti](https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg) | Public Domain |
 | [Dominican Republic](https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg) | Public Domain |
@@ -182,6 +187,7 @@
 | [Ecuador](https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg) | Public Domain |
 | [Edinburgh](https://commons.wikimedia.org/wiki/File:Flag_of_Edinburgh.svg "Source page lists CC BY-SA 2.5, CC BY-SA 3.0, GFDL") | CC BY-SA 3.0 |
 | [Egypt](https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg) | Public Domain |
+| [Egypt Eyalet](https://commons.wikimedia.org/wiki/File:Flag_of_Muhammad_Ali.svg) | CC0 |
 | [El Salvador](https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg) | Public Domain |
 | Embarcadero | Public Domain |
 | Embarcadero 1 | Public Domain |
@@ -207,6 +213,7 @@
 | [Estonia](https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg) | Public Domain |
 | [Eswatini](https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg) | Public Domain |
 | [Ethiopia](https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia_%281991%E2%80%931996%29.svg) | Public Domain |
+| [Etruria](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Etruria.svg) | Public Domain |
 | [European Union](https://commons.wikimedia.org/wiki/File:Flag_of_Europe.svg) | Public Domain |
 | Expedition | Public Domain |
 | Fatmid Caliphate | Public Domain |
@@ -252,6 +259,7 @@
 | [Guyana](https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg) | Public Domain |
 | [Haiti](https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg) | Public Domain |
 | [Hamburg](https://commons.wikimedia.org/wiki/File:Flag_of_Hamburg.svg) | Public Domain |
+| [Hanover](https://commons.wikimedia.org/wiki/File:Flag_of_Hanover_%281692%29.svg) | CC BY-SA 2.5 |
 | Happy Bubbles | Public Domain |
 | Hard Rock Cafe | Public Domain |
 | [Hawaii](https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg) | Public Domain |
@@ -259,6 +267,8 @@
 | Hearts of San Francisco | GitGetGot415 |
 | Henan | Public Domain |
 | [Herero](https://commons.wikimedia.org/wiki/File:Flag_of_Hereroland.svg) | Public Domain |
+| [Hesse-Darmstadt](https://commons.wikimedia.org/wiki/File:Flagge_Gro%C3%9Fherzogtum_Hessen_ohne_Wappen.svg) | Public Domain |
+| [Hesse-Kassel](https://commons.wikimedia.org/wiki/File:Flag_of_Hesse.svg "Design reference for the red and white state colors") | Public Domain |
 | [Hokkaido](https://commons.wikimedia.org/wiki/File:Flag_of_Hokkaido_Prefecture.svg) | Public Domain |
 | [Holy Britannian Empire](https://commons.wikimedia.org/wiki/File:Holy_Britannian_Empire.svg) | CC BY 4.0 |
 | [Holy Roman Empire](https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg "Source page lists CC BY-SA 3.0") | CC BY-SA 3.0 |
@@ -316,6 +326,7 @@
 | [Kingdom of Armenia](https://commons.wikimedia.org/wiki/File:Standard_of_the_Artaxiad_dynasty.svg) | Public Domain |
 | [Kingdom of Flanders-Wallonia](https://kaiserreich.wiki/File:Flanders-Wallonia.png) | Kaiserreich |
 | [Kingdom of France](https://commons.wikimedia.org/wiki/File:Royal_Standard_of_the_King_of_France.svg "Source page lists CC BY-SA 3.0") | CC BY-SA 3.0 |
+| [Kingdom of Italy](https://commons.wikimedia.org/wiki/File:Flag_of_the_Napoleonic_Kingdom_of_Italy.svg "Design reference; the game flag is drawn separately without the eagle") | Public Domain |
 | [Kingdom of Lithuania](https://kaiserreich.wiki/File:Flag_of_the_Kingdom_of_Lithuania.svg) | Kaiserreich |
 | [Kingdom of Portugal](https://github.com/Kaiserreich/Kaiserreich-HOI4/blob/1.0.4/gfx/flags/POR_monarchy.tga) | Kaiserreich |
 | [Kingdom of Russia](https://github.com/Kaiserreich/Kaiserreich-HOI4/blob/1.7.2/gfx/flags/RUS_empire.tga) | Kaiserreich |
@@ -346,6 +357,7 @@
 | [Los Angeles](https://commons.wikimedia.org/wiki/File:Flag_of_Los_Angeles%2C_California.svg) | Public Domain |
 | [Louisiana](https://commons.wikimedia.org/wiki/File:Flag_of_Louisiana.svg) | Public Domain |
 | [Luang Phrabang](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Luang_Phrabang_%281707-1893%29.svg "Source page lists CC BY-SA 4.0") | CC BY-SA 4.0 |
+| [Lucca](https://commons.wikimedia.org/wiki/File:Flag_of_the_Principality_of_Lucca_%281805-1809%29.svg) | Public Domain |
 | Lunda | Public Domain |
 | [Luxembourg](https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg) | Public Domain |
 | [Lviv](https://commons.wikimedia.org/wiki/File:Flag_of_Lviv_Oblast.svg) | Public Domain |
@@ -384,6 +396,7 @@
 | [Minnesota](https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg) | Public Domain |
 | [Mississippi](https://commons.wikimedia.org/wiki/File:Flag_of_Mississippi.svg) | Copyrighted free use |
 | [Missouri](https://commons.wikimedia.org/wiki/File:Flag_of_Missouri.svg) | Public Domain |
+| [Moldavia](https://commons.wikimedia.org/wiki/File:Flag_of_Moldavia.svg) | Public Domain |
 | [Moldova](https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg) | Public Domain |
 | [Mongol Empire](https://www.paxhistoria.co/flags/433a7492-6501-492a-9628-80c18b363529 "Design reference for the reconstructed blue banner with a white flame, sun, and crescent") | Public Domain |
 | [Mongolia](https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg) | Public Domain |
@@ -399,6 +412,7 @@
 | [Namibia](https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg) | Public Domain |
 | [Naples](https://commons.wikimedia.org/wiki/File:Flag_of_Naples.svg) | Public Domain |
 | [Napoleonic France](https://commons.wikimedia.org/wiki/File:Flag_of_France.svg) | Public Domain |
+| [Nassau](https://commons.wikimedia.org/wiki/File:Flagge_Herzogtum_Nassau_%281806-1866%29.svg) | Public Domain |
 | Nathan's Hot Dog Cart | Public Domain |
 | [National France](https://kaiserreich.wiki/File:Flag_of_Exile_French_Republic.svg) | Kaiserreich |
 | [Nationalist China](https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg) | Public Domain |
@@ -440,6 +454,7 @@
 | [Ohio](https://commons.wikimedia.org/wiki/File:Flag_of_Ohio.svg) | Public Domain |
 | [Oklahoma](https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg) | Public Domain |
 | [Oldegård](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kalmar_Union.svg) | Public Domain |
+| [Oldenburg](https://commons.wikimedia.org/wiki/File:Civil_flag_of_Oldenburg.svg) | Public Domain |
 | [Oman](https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg) | OGL-om 1.0 |
 | [Omani Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Omani_Empire.svg "Source page lists CC BY-SA 4.0") | CC BY-SA 4.0 |
 | [Omsk](https://tno.wiki.gg/wiki/File:Siberian_Black_League.png) | TNO |
@@ -525,6 +540,7 @@
 | [Puerto Rico](https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg) | Public Domain |
 | [Punjab](https://commons.wikimedia.org/wiki/File:Flag_of_Punjab.svg "Source page lists CC BY-SA 3.0 and GFDL") | CC BY-SA 3.0 |
 | [Puntland](https://commons.wikimedia.org/wiki/File:Flag_of_Puntland.svg) | Public Domain |
+| [Qajar Persia](https://commons.wikimedia.org/wiki/File:Flag_of_Agha_Mohammad_Khan.svg) | Public Domain |
 | [Qatar](https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg) | Public Domain |
 | [Qing Dynasty](https://commons.wikimedia.org/wiki/File:Flag_of_China_%281889%E2%80%931912%29.svg) | Public Domain |
 | [Quebec](https://commons.wikimedia.org/wiki/File:Flag_of_Quebec.svg) | Public Domain |
@@ -559,6 +575,7 @@
 | [Sakha](https://commons.wikimedia.org/wiki/File:Flag_of_Sakha.svg) | Public Domain |
 | [Sakhalin](https://commons.wikimedia.org/wiki/File:Flag_of_Sakhalin_Oblast.svg) | Public Domain |
 | [Salta](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Salta.svg "Source page lists CC BY 4.0") | CC BY 4.0 |
+| [Salzburg](https://commons.wikimedia.org/wiki/File:Flag_of_Salzburg_%28state%29.svg) | Public Domain |
 | [Sámi](https://commons.wikimedia.org/wiki/File:Sami_flag.svg) | Public Domain |
 | [San Francisco](https://commons.wikimedia.org/wiki/File:Flag_of_San_Francisco,_California.svg) | Public Domain |
 | San Francisco Carousel | Public Domain |
@@ -568,6 +585,7 @@
 | [Sardinia](https://commons.wikimedia.org/wiki/File:Flag_of_Sardinia.svg "Source page lists CC BY-SA 3.0, GFDL") | CC BY-SA 3.0 |
 | [Saskatchewan](https://commons.wikimedia.org/wiki/File:Flag_of_Saskatchewan.svg) | Public Domain |
 | [Saudi Arabia](https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg) | Public Domain |
+| [Saxon Duchies](https://commons.wikimedia.org/wiki/File:Flagge_Gro%C3%9Fherzogtum_Sachsen-Weimar-Eisenach_%281813-1897%29.svg) | Public Domain |
 | [Saxony](https://commons.wikimedia.org/wiki/File:Flag_of_Saxony.svg) | Public Domain |
 | Scary Russian Empire | Public Domain |
 | [Scotland](https://commons.wikimedia.org/wiki/File:Flag_of_Scotland.svg) | Public Domain |
@@ -674,10 +692,12 @@
 | [Transylvania](https://commons.wikimedia.org/wiki/File:Flag_of_Transylvania_%28Local%29.svg) | Public Domain |
 | [Trazbon](https://www.crwflags.com/fotw/flags/tr-61-tz.html "White flag of Trabzon Metropolitan Municipality") | Public Domain |
 | [Trinidad and Tobago](https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg) | Public Domain |
+| [Tripoli](https://commons.wikimedia.org/wiki/File:Maritime_flag_of_Regency_of_Tripoli_%2818th_century%29.svg) | Public Domain |
 | Trish's Chocolate | Public Domain |
 | Trish's Mini Donuts | Public Domain |
 | [Trucial States](https://commons.wikimedia.org/wiki/File:Flag_of_the_Trucial_States_%281968%E2%80%931971%29.svg) | Public Domain |
 | [Tuareg](https://commons.wikimedia.org/wiki/File:Touareg_People_Flag.svg) | Public Domain |
+| [Tunis](https://commons.wikimedia.org/wiki/File:Flag_of_the_Bey_of_Tunis.svg) | Public Domain |
 | [Tunisia](https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg) | Public Domain |
 | [Turkestan Republic](https://commons.wikimedia.org/wiki/File:Flag_of_the_Turkestan_%28Kokand%29_Autonomy.svg) | Public Domain |
 | [Turkey](https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg) | Public Domain |
@@ -747,6 +767,7 @@
 | Wooden Sidewalk 7 | GitGetGot415 |
 | Wooden Sidewalk 8 | GitGetGot415 |
 | Wooden Sidewalk 9 | GitGetGot415 |
+| [Württemberg](https://commons.wikimedia.org/wiki/File:Flagge_K%C3%B6nigreich_W%C3%BCrttemberg_%281809%E2%80%931816%29.svg) | Public Domain |
 | [Wyoming](https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg) | Public Domain |
 | [Xibei San Ma](https://forumcontent.paradoxplaza.com/public/319221/Hoi4_Warlords_Group_v02.jpg "Paradox Waking the Tiger artwork with the Xibei San Ma flag") | Paradox |
 | [Xikang Clique](https://tno.fandom.com/wiki/File:Xikang_flag_diy.png "TNO wiki flag for the NRA 24th Army") | TNO |
