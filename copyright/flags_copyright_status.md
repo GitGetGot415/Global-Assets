@@ -5,10 +5,13 @@
 | [49ers](https://www.49ers.com/2025visualrefresh "Design reference for the team logo on the game flag") | Public Domain |
 | [Aboriginals](https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg) | Copyrighted free use |
 | [Abyssonia](https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia_%28blank%29.svg) | Public Domain |
+| [Aceh](https://commons.wikimedia.org/wiki/File:Flag_of_the_Aceh_Sultanate.svg) | Public Domain |
 | [Achaemenid Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Acahemenid_empire_during_the_battle_of_Cunaxa.png) | CC BY-SA 4.0 |
 | Adventure Cat Sailing Charters | Public Domain |
 | [Afghanistan](https://commons.wikimedia.org/wiki/File:Flag_of_Afghanistan_%282013%E2%80%932021%29.svg) | Public Domain |
 | [Afrika Korps](https://commons.wikimedia.org/wiki/File:Afrika_Korps_emblem.svg) | Public Domain |
+| Ahom Kingdom | Public Domain |
+| [Ainu](https://commons.wikimedia.org/wiki/File:Ainu_flag.svg) | CC BY-SA 4.0 |
 | [Aktobe](https://commons.wikimedia.org/wiki/File:Flag_of_Aktobe,_Kazakhstan.gif) | Public Domain |
 | [Alabama](https://commons.wikimedia.org/wiki/File:Flag_of_Alabama.svg) | Public Domain |
 | [Alash Autonomy](https://commons.wikimedia.org/wiki/File:AlashOrdaFlagIn.png) | Public Domain |
@@ -41,6 +44,7 @@
 | [Armenia](https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg) | Public Domain |
 | Artly Robot Coffee | Public Domain |
 | [Aruba](https://commons.wikimedia.org/wiki/File:Flag_of_Aruba.svg) | Public Domain |
+| [Asante](https://commons.wikimedia.org/wiki/File:Flag_of_Ashanti.svg) | Public Domain |
 | Atalia's Gelato | Public Domain |
 | Atlantis | Public Domain |
 | [Atyrau](https://commons.wikimedia.org/wiki/File:Flag_of_Atyrau,_Kazakhstan.svg) | Public Domain |
@@ -50,6 +54,7 @@
 | [Austria](https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg) | Public Domain |
 | [Austria-Hungary](https://commons.wikimedia.org/wiki/File:Flag_of_Austria-Hungary.svg) | CC BY-SA 3.0 |
 | [Austrian Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Habsburg_Monarchy.svg) | Public Domain |
+| [Awadh](https://commons.wikimedia.org/wiki/File:Flag_of_Awadh.svg) | CC BY-SA 3.0 |
 | Ayutthaya Kingdom | Public Domain |
 | [Azad Hind](https://commons.wikimedia.org/wiki/File:AzadHindFlag.png "Design reference for the springing tiger tricolor") | Public Domain |
 | [Azande](https://commons.wikimedia.org/wiki/File:Flag_of_the_Azania_Liberation_Front.svg "Matching flag design from the Azania Liberation Front") | Public Domain |
@@ -103,6 +108,7 @@
 | Build-A-Bear Workshop | Public Domain |
 | [Bukhara](https://commons.wikimedia.org/wiki/File:Flag_of_the_Emirate_of_Bukhara.svg) | Public Domain |
 | [Bulgaria](https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg) | Public Domain |
+| Bunyoro | Public Domain |
 | [Burkina Faso](https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg) | Public Domain |
 | [Burundi](https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg) | Public Domain |
 | [Buryatia](https://tno.wiki.gg/wiki/File:Tno_buryatia.png) | TNO |
@@ -133,6 +139,7 @@
 | Clothing Store | Public Domain |
 | [Colombia](https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg) | Public Domain |
 | [Colorado](https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg) | Public Domain |
+| Comanche | Public Domain |
 | [Combined Syndicates of America](https://kaiserreich.wiki/File:CSA_flag.jpg) | Kaiserreich |
 | COMINTERN | misteron |
 | [Commune of France](https://kaiserreich.wiki/File:Commune_of_France_flag_new.png) | Kaiserreich |
@@ -161,6 +168,7 @@
 | [Czechia](https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg) | Public Domain |
 | Czechochechnyaslovenoslovakia | Public Domain |
 | [Czechoslovakia](https://commons.wikimedia.org/wiki/File:Flag_of_Czechoslovakia.svg) | Public Domain |
+| Dahomey | Public Domain |
 | [Danubia](https://kaisercatcinema.com/products/danubian-federation-flag "Kaiserreich Danubian Federation flag design") | Kaiserreich |
 | [Danzig](https://commons.wikimedia.org/wiki/File:Flag_of_the_Free_City_of_Danzig.svg) | Public Domain |
 | [Darfur](https://commons.wikimedia.org/wiki/File:Flag_of_Darfur_Liberation_Front.svg) | Public Domain |
@@ -262,6 +270,7 @@
 | [Hanover](https://commons.wikimedia.org/wiki/File:Flag_of_Hanover_%281692%29.svg) | CC BY-SA 2.5 |
 | Happy Bubbles | Public Domain |
 | Hard Rock Cafe | Public Domain |
+| [Hausa States](https://commons.wikimedia.org/wiki/File:Flag_of_the_Hausa_people.svg) | CC BY-SA 3.0 |
 | [Hawaii](https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg) | Public Domain |
 | Hearts in San Francisco | Public Domain |
 | Hearts of San Francisco | GitGetGot415 |
@@ -276,6 +285,7 @@
 | Humble Sea Brewing Co. | Public Domain |
 | Hunan Clique | Public Domain |
 | [Hungary](https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg) | Public Domain |
+| [Hyderabad](https://commons.wikimedia.org/wiki/File:Asafia_flag_of_Hyderabad_State.png) | Public Domain |
 | I Love SF | Public Domain |
 | Iberia | Public Domain |
 | [Iceland](https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg) | Public Domain |
@@ -304,12 +314,14 @@
 | Japanese Pacific States | Public Domain |
 | Java | Public Domain |
 | Jefferson Street | Public Domain |
+| [Johor](https://commons.wikimedia.org/wiki/File:Flag_of_Johor_%281855%E2%80%931865%29.svg) | Public Domain |
 | [Jordan](https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg) | Public Domain |
 | [Joseon](https://commons.wikimedia.org/wiki/File:Flag_of_Korea_%281882%E2%80%931910%29.svg "Source page lists GPL, PDM, Public domain") | Public Domain |
 | [Kalat](https://commons.wikimedia.org/wiki/File:KalatFlag.gif "Source page lists CC BY-SA 3.0, GFDL") | CC BY-SA 3.0 |
 | [Kaliningrad](https://commons.wikimedia.org/wiki/File:Flag_of_Kaliningrad_Oblast.svg) | Public Domain |
 | [Kalmar Union](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kalmar_Union.svg) | Public Domain |
 | [Kamchatka](https://tno.wiki.gg/wiki/File:Pacific_Fleet.png) | TNO |
+| Kandy | Public Domain |
 | [Kansas](https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg) | Public Domain |
 | [Karelia](https://commons.wikimedia.org/wiki/File:Flag_of_Karelia.svg) | Public Domain |
 | [Kashmir](https://commons.wikimedia.org/wiki/File:Flag_of_Azad_Kashmir.svg) | Public Domain |
@@ -333,6 +345,8 @@
 | [Kingdom of Sardinia](https://github.com/Kaiserreich/Kaiserreich-HOI4/blob/1.7.2/gfx/flags/SRD.tga) | Kaiserreich |
 | [Kingdom of Two Sicilies](https://kaiserreich.wiki/File:Two_Sicilies.png) | Kaiserreich |
 | [Kokand](https://commons.wikimedia.org/wiki/File:Flag_of_the_Khanate_of_Kokand.svg) | Public Domain |
+| Kong Empire | Public Domain |
+| [Kongo](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Kongo_according_to_Giovanni_Cavazzi_da_Montecuccolo.svg) | Public Domain |
 | [Korea](https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg) | Public Domain |
 | [Kosovo](https://commons.wikimedia.org/wiki/File:Flag_of_Kosovo.svg) | Public Domain |
 | [Kurdistan](https://commons.wikimedia.org/wiki/File:Flag_of_Kurdistan.svg) | Public Domain |
@@ -357,6 +371,7 @@
 | [Los Angeles](https://commons.wikimedia.org/wiki/File:Flag_of_Los_Angeles%2C_California.svg) | Public Domain |
 | [Louisiana](https://commons.wikimedia.org/wiki/File:Flag_of_Louisiana.svg) | Public Domain |
 | [Luang Phrabang](https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Luang_Phrabang_%281707-1893%29.svg "Source page lists CC BY-SA 4.0") | CC BY-SA 4.0 |
+| Luba | Public Domain |
 | [Lucca](https://commons.wikimedia.org/wiki/File:Flag_of_the_Principality_of_Lucca_%281805-1809%29.svg) | Public Domain |
 | Lunda | Public Domain |
 | [Luxembourg](https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg) | Public Domain |
@@ -376,6 +391,8 @@
 | [Manchester](https://commons.wikimedia.org/wiki/File:County_Flag_of_Greater_Manchester_variant.svg) | Public Domain |
 | [Manchukuo](https://commons.wikimedia.org/wiki/File:Flag_of_Manchukuo.svg) | Public Domain |
 | [Manitoba](https://commons.wikimedia.org/wiki/File:Flag_of_Manitoba.svg) | Public Domain |
+| [Maori](https://commons.wikimedia.org/wiki/File:Tino_Rangatiratanga_Maori_sovereignty_movement_flag.svg) | Public Domain |
+| [Mapuche](https://commons.wikimedia.org/wiki/File:Flag_of_the_Mapuches_%281992%29.svg) | Public Domain |
 | [Maracaibo](https://commons.wikimedia.org/wiki/File:Bandera_de_Maracaibo.svg "Source page lists CC BY-SA 3.0, Public domain") | Public Domain |
 | [Maranhão](https://commons.wikimedia.org/wiki/File:Bandeira_do_Maranh%C3%A3o.svg) | Public Domain |
 | [Maratha Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Maratha_Empire.svg) | Public Domain |
@@ -405,10 +422,12 @@
 | [Morocco](https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg) | Public Domain |
 | [Moscow](https://commons.wikimedia.org/wiki/File:Flag_of_Moscow,_Russia.svg) | Public Domain |
 | Moss | Public Domain |
+| Mossi Kingdoms | Public Domain |
 | [Mountainous Republic of the Northern Caucasus](https://commons.wikimedia.org/wiki/File:Flag_of_the_Mountain_Republic.svg "Design reference for the game flag. Source page lists CC BY-SA 4.0") | License unverified |
 | [Mozambique](https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg) | Public Domain |
 | [Muscogee](https://commons.wikimedia.org/wiki/File:Muscogee_Nation_Seal.png "Seal used on the game flag") | Public Domain |
 | [Myanmar](https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg) | Public Domain |
+| [Mysore](https://commons.wikimedia.org/wiki/File:Flag_of_Mysore.svg) | Public Domain |
 | [Namibia](https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg) | Public Domain |
 | [Naples](https://commons.wikimedia.org/wiki/File:Flag_of_Naples.svg) | Public Domain |
 | [Napoleonic France](https://commons.wikimedia.org/wiki/File:Flag_of_France.svg) | Public Domain |
@@ -462,9 +481,11 @@
 | [Orange Free State](https://commons.wikimedia.org/wiki/File:Flag_of_the_Orange_Free_State.svg) | Public Domain |
 | [Ordensstaat Burgund](https://commons.wikimedia.org/wiki/File:Ordensstaat_Burgundy_flag.webp) | TNO |
 | [Oregon](https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg) | Public Domain |
+| Oromo | Public Domain |
 | [Orsk](https://tno.wiki.gg/wiki/File:Flag_of_the_Dirlewanger_Brigade.png) | TNO |
 | [Ostafrika](https://static.wikia.nocookie.net/eestialthistory/images/8/84/Flag_of_Reichskommissariat_Ostafrika_%28TNO%29.png/revision/latest) | TNO |
 | [Ottoman Empire](https://commons.wikimedia.org/wiki/File:Flag_of_the_Ottoman_Empire.svg) | Public Domain |
+| Oyo Empire | Public Domain |
 | Pacific Islands Forum | Public Domain |
 | Pacific States of America | Kaiserreich |
 | [Pakistan](https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg) | Public Domain |
@@ -547,6 +568,7 @@
 | [Queensland](https://commons.wikimedia.org/wiki/File:Flag_of_Queensland.svg) | Public Domain |
 | Quick Tag | Public Domain |
 | [Rahanweyn](https://commons.wikimedia.org/wiki/File:Flag_of_South_West_State_of_Somalia.svg) | Public Domain |
+| [Rajputana](https://commons.wikimedia.org/wiki/File:Flag_of_Jaipur.svg) | Public Domain |
 | Ramp | GitGetGot415 |
 | [Reichskommissariat Kaukasien](https://tno.wiki.gg/wiki/File:Reichskommissariat_Kaukasien.png) | TNO |
 | [Reichskommissariat Moskowien](https://tno.wiki.gg/wiki/File:Reichskommissariat_Moskowien.png) | TNO |
@@ -568,10 +590,12 @@
 | Rome | Public Domain |
 | [Rondon](https://commons.wikimedia.org/wiki/File:Flag_of_England.svg) | Public Domain |
 | [Roraima](https://commons.wikimedia.org/wiki/File:Bandeira_de_Roraima.svg) | Public Domain |
+| Rozvi Empire | Public Domain |
 | [Russia](https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg) | Public Domain |
 | [Russian Empire](https://commons.wikimedia.org/wiki/File:Flag_of_Russia_%281858%E2%80%931896%29.svg) | Public Domain |
 | [Rwanda](https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg) | Public Domain |
 | [Safavid Empire](https://commons.wikimedia.org/wiki/File:Safavid_Flag.svg) | Public Domain |
+| Sakalava | Public Domain |
 | [Sakha](https://commons.wikimedia.org/wiki/File:Flag_of_Sakha.svg) | Public Domain |
 | [Sakhalin](https://commons.wikimedia.org/wiki/File:Flag_of_Sakhalin_Oblast.svg) | Public Domain |
 | [Salta](https://commons.wikimedia.org/wiki/File:Bandera_de_la_Provincia_de_Salta.svg "Source page lists CC BY 4.0") | CC BY 4.0 |
@@ -593,7 +617,9 @@
 | Sea Lion Statue | Public Domain |
 | Sea Lion Viewing Area | Public Domain |
 | Sea Lions | Public Domain |
+| Segu | Public Domain |
 | [Senegal](https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg) | Public Domain |
+| Sennar | Public Domain |
 | [Serbia](https://commons.wikimedia.org/wiki/File:Civil_Flag_of_Serbia.svg) | Public Domain |
 | [Shangdong Clique](https://kaiserreich.wiki/File:Shandong.png) | Kaiserreich |
 | Shanghai | Public Domain |
@@ -618,6 +644,7 @@
 | [Silesia](https://commons.wikimedia.org/wiki/File:Flag_of_Silesia.svg) | Public Domain |
 | [Sinaloa](https://commons.wikimedia.org/wiki/File:Flag_of_Sinaloa.svg "Source page lists CC BY-SA 3.0, GFDL, Public domain") | Public Domain |
 | [Sinaloa Cartel](https://commons.wikimedia.org/wiki/File:C.D.S.png "Design reference for the C.D.S. lettering and tricolor stripe") | Public Domain |
+| Sindh | Public Domain |
 | [Singapore](https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg) | Public Domain |
 | Skystar Wheel | Public Domain |
 | [Slovakia](https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg) | Public Domain |
@@ -647,6 +674,7 @@
 | [Sudwestafrika](https://static.wikia.nocookie.net/the-new-order-the-last-days-of-europe/images/e/eb/Sudwestafrika.png/revision/latest) | TNO |
 | Sulawesi | Public Domain |
 | Sulawesi Separatists | Public Domain |
+| [Sulu](https://commons.wikimedia.org/wiki/File:Late_19th_Century_Flag_of_Sulu.svg) | Public Domain |
 | Sumatra | Public Domain |
 | Sunglass Hut | Public Domain |
 | [Suriname](https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg) | Public Domain |
@@ -736,6 +764,7 @@
 | [Volgograd](https://commons.wikimedia.org/wiki/File:Flag_of_Volgograd_Oblast.svg) | Public Domain |
 | [Vorkuta](https://tno.wiki.gg/wiki/File:Vorkuta.png) | TNO |
 | [Voroniya](https://commons.wikimedia.org/wiki/File:Flag_of_Russia_%281858%E2%80%931896%29.svg) | Public Domain |
+| Wadai | Public Domain |
 | [Wales](https://commons.wikimedia.org/wiki/File:Flag_of_Wales.svg) | Public Domain |
 | [Wallachia](https://commons.wikimedia.org/wiki/File:Flag_of_Wallachia.svg) | Public Domain |
 | [Washington](https://commons.wikimedia.org/wiki/File:Flag_of_Washington.svg) | Public Domain |
@@ -769,6 +798,7 @@
 | Wooden Sidewalk 9 | GitGetGot415 |
 | [Württemberg](https://commons.wikimedia.org/wiki/File:Flagge_K%C3%B6nigreich_W%C3%BCrttemberg_%281809%E2%80%931816%29.svg) | Public Domain |
 | [Wyoming](https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg) | Public Domain |
+| Xhosa | Public Domain |
 | [Xibei San Ma](https://forumcontent.paradoxplaza.com/public/319221/Hoi4_Warlords_Group_v02.jpg "Paradox Waking the Tiger artwork with the Xibei San Ma flag") | Paradox |
 | [Xikang Clique](https://tno.fandom.com/wiki/File:Xikang_flag_diy.png "TNO wiki flag for the NRA 24th Army") | TNO |
 | Xinjiang | Public Domain |
